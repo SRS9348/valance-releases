@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valance – Privacy Policy</title>
+<style>
+:root{
+  --bg:#ffffff; --fg:#1d1d1f; --muted:#5f6368; --accent:#0b6e4f; --line:#e3e6ea; --card:#f5f7f9;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#121417; --fg:#e8eaed; --muted:#9aa0a6; --accent:#5fd3a8; --line:#2c3036; --card:#1b1e23;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#121417; --fg:#e8eaed; --muted:#9aa0a6; --accent:#5fd3a8; --line:#2c3036; --card:#1b1e23;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--fg);
+  font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  padding:24px 16px 48px;
+}
+main{max-width:720px;margin:0 auto;overflow-wrap:anywhere}
+h1{font-size:1.6rem;margin:0 0 8px;color:var(--accent)}
+h2{font-size:1.15rem;margin:28px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+p,li{margin:8px 0}
+ul{padding-left:20px}
+.note{
+  font-size:.85rem;color:var(--muted);background:var(--card);border:1px solid var(--line);
+  border-radius:8px;padding:8px 12px;margin:0 0 16px;
+}
+.summary{background:var(--card);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0}
+table{border-collapse:collapse;width:100%;min-width:480px;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+th{background:var(--card)}
+code{font-size:.9em;background:var(--card);padding:1px 4px;border-radius:4px}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<h1>Valance – Privacy Policy</h1>
+<p class="note">📌 <strong>Valance 1.3.5</strong> (released 2026-12-03) · Last updated: <strong>2026-12-03</strong></p>
+<p class="note">Last updated: 2026-12-03 · draft for Google Play — the owner fills in the contact line and publishes it on a public web page</p>
+
+<p>Valance is a personal account book app. This policy explains what happens to your information.</p>
+
+<h2>Short version</h2>
+<div class="summary">
+<ul>
+<li><strong>No account, no login, no Valance server.</strong> Your books, entries and photos are stored <strong>only on your phone</strong>.</li>
+<li>We (the makers of Valance) <strong>cannot see</strong> your data. Nothing is sent to us.</li>
+<li>No ads, no tracking, no analytics, no selling of data.</li>
+</ul>
+</div>
+
+<h2>What is stored on your phone</h2>
+<p>Your name, optional mobile number, optional UPI ID, business details you type, books, entries, parties, budgets and bill photos. They stay in Valance's private storage. "Erase Valance on this phone" deletes all of it. If you choose to save your backup password with your fingerprint, it is kept in the Android Keystore on your phone, locked to your fingerprint, and is removed when you erase Valance.</p>
+
+<h2>When something leaves your phone — only when you choose it</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Feature</th><th>What is sent</th><th>Where</th></tr></thead>
+<tbody>
+<tr><td>Google Drive backup</td><td>Your books and entries (encrypted on the phone if you set a backup password) and photos</td><td><strong>Your own</strong> Google Drive, folder "Valance". Valance asks only for access to the files it creates (<code>drive.file</code>).</td></tr>
+<tr><td>Photo links in reports</td><td>Copies of the photos in that report</td><td>Your Drive folder "Valance/dead-drops"; anyone with a link can open those photos. Off unless you turn it on.</td></tr>
+<tr><td>Backup file</td><td>Everything, incl. photos</td><td>Wherever you save or send the file</td></tr>
+<tr><td>Business mode (Wi-Fi)</td><td>Books of the business you share, encrypted</td><td>Directly to phones on the same Wi-Fi that scanned your QR code</td></tr>
+<tr><td>Reports, receipts, reminders</td><td>What is in that report / message</td><td>The app you share it with (WhatsApp, SMS, email …)</td></tr>
+<tr><td>Check for updates (not in the Google Play version)</td><td>Nothing about you; the app reads the newest version number</td><td>GitHub</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Permissions</h2>
+<ul>
+<li><strong>Camera</strong> – scan a bill or a business QR code. Photos stay on the phone.</li>
+<li><strong>Microphone</strong> – speak an entry. Speech is turned into text by your phone's speech service.</li>
+<li><strong>Notifications</strong> – daily reminder you can turn on (POST_NOTIFICATIONS).</li>
+<li><strong>Start after restart</strong> (RECEIVE_BOOT_COMPLETED) – keeps the daily reminder working after your phone restarts.</li>
+<li><strong>Fingerprint / face</strong> – App Lock, checked by the phone; Valance never sees your fingerprint or face. The same fingerprint check (USE_BIOMETRIC) unlocks the saved backup password, if you choose that.</li>
+<li><strong>Internet / Wi-Fi state</strong> – Google Drive backup and business mode on the same Wi-Fi.</li>
+<li><strong>Storage (Android 9 and older)</strong> – save reports to Downloads.</li>
+</ul>
+
+<h2>Bill scanning and speech</h2>
+<p>Text on bill photos is read <strong>on the phone</strong>. The smart document scanner runs on the phone through Google Play services. Speech-to-text uses your phone's own Google speech engine: when the offline language pack is installed, speech is handled on the phone; otherwise Google may process the audio online, according to Google's own privacy policy. Valance never sends your entries (books, amounts, remarks) anywhere.</p>
+<h2>Widgets and PDF footer</h2>
+<p>Home-screen widgets show your book names and balances on your home screen. "Hide amounts" in Valance hides them. The optional "Made with Valance" footer on shared PDFs contains no personal data; you can switch it off in App Settings.</p>
+
+<h2>Children</h2>
+<p>Valance is not made for children under 13.</p>
+
+<h2>Changes and contact</h2>
+<p>Changes to this policy are shown here with a new date. Questions: <a href="mailto:valance.app@gmail.com">valance.app@gmail.com</a>.</p>
+</main>
+</body>
+</html>
