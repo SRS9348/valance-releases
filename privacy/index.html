@@ -2,100 +2,173 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Valance – Privacy Policy</title>
+<meta name="description" content="Valance keeps your books on your phone. No account, no login, no Valance server, no ads, no tracking.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f8f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1413" media="(prefers-color-scheme: dark)">
 <style>
+/* One file, nothing loaded from anywhere: no fonts, no scripts from others, no cookies. */
 :root{
-  --bg:#ffffff; --fg:#1d1d1f; --muted:#5f6368; --accent:#0b6e4f; --line:#e3e6ea; --card:#f5f7f9;
+  --bg:#f6f8f7; --paper:#ffffff; --ink:#14201d; --soft:#51615c; --line:#dce4e1; --green:#0b6b58; --wash:#e6f3ee;
+  --pad:clamp(20px,5vw,64px); --gap:clamp(56px,9vw,104px);
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#121417; --fg:#e8eaed; --muted:#9aa0a6; --accent:#5fd3a8; --line:#2c3036; --card:#1b1e23;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#121417; --fg:#e8eaed; --muted:#9aa0a6; --accent:#5fd3a8; --line:#2c3036; --card:#1b1e23;
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0e1413; --paper:#151d1b; --ink:#eaf0ee; --soft:#a3b2ad; --line:#26312e; --green:#4fdcae; --wash:#12302a}
 }
 *{box-sizing:border-box}
-html,body{margin:0;padding:0}
-body{
-  background:var(--bg); color:var(--fg);
-  font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  padding:24px 16px 48px;
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{margin:0; background:var(--bg); color:var(--ink); font:400 clamp(1rem,.96rem + .2vw,1.125rem)/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif; overflow-wrap:break-word}
+a{color:var(--green); text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--green); outline-offset:3px; border-radius:4px}
+.skip{position:absolute; left:-999px} .skip:focus{left:16px; top:12px; background:var(--paper); padding:10px 16px; z-index:2}
+.wrap{max-width:1180px; margin:0 auto; padding-inline:max(var(--pad),env(safe-area-inset-left))}
+
+header{padding-block:clamp(24px,4vw,40px) 0}
+.brand{display:inline-flex; align-items:center; gap:10px; font-weight:650; font-size:1.125rem; letter-spacing:-.01em}
+.brand svg{height:22px; width:auto; display:block}
+h1{font-size:clamp(2.6rem,1.6rem + 5vw,5.25rem); line-height:1.02; letter-spacing:-.035em; font-weight:700; margin:clamp(48px,9vw,112px) 0 0; max-width:12ch; text-wrap:balance}
+.lead{font-size:clamp(1.1rem,1rem + .6vw,1.4rem); line-height:1.5; color:var(--soft); max-width:36ch; margin:clamp(18px,2.4vw,28px) 0 0; text-wrap:pretty}
+.date{color:var(--soft); font-size:.95rem; margin:14px 0 0}
+
+.short{list-style:none; margin:clamp(40px,6vw,72px) 0 0; padding:0; display:grid; border-top:1px solid var(--line)}
+.short li{padding:20px 0; border-bottom:1px solid var(--line); color:var(--soft); font-size:clamp(1.06rem,1rem + .3vw,1.2rem); line-height:1.5; text-wrap:pretty}
+.short strong{color:var(--ink); font-weight:650}
+
+.body{padding-block:var(--gap)}
+nav h2{all:unset; display:block; font-size:.95rem; font-weight:600; color:var(--soft)}
+nav ol{list-style:none; margin:10px 0 0; padding:0}
+nav a{display:block; padding:9px 0; color:var(--ink); text-decoration:none; line-height:1.35}
+nav a:hover{color:var(--green); text-decoration:underline}
+nav{border:1px solid var(--line); border-radius:16px; background:var(--paper); padding:18px 20px}
+section{padding-top:var(--gap); scroll-margin-top:0}
+section:first-child{padding-top:0}
+main h2{font-size:clamp(1.5rem,1.25rem + 1.1vw,2.1rem); line-height:1.15; letter-spacing:-.02em; font-weight:680; margin:0 0 18px; max-width:28ch; text-wrap:balance}
+main p{margin:0 0 1em; max-width:66ch; text-wrap:pretty}
+
+.flow{border-top:1px solid var(--line)}
+.flow article{padding:24px 0; border-bottom:1px solid var(--line)}
+.flow h3,.perm dt{margin:0; font-size:1.08rem; font-weight:650; line-height:1.35}
+.flow dl{margin:12px 0 0; display:grid; gap:12px}
+.flow dt{font-size:.9rem; color:var(--soft)}
+.flow dd,.perm dd{margin:2px 0 0}
+code{font:.92em/1.4 ui-monospace,SFMono-Regular,Consolas,monospace; background:var(--wash); padding:.1em .35em; border-radius:5px}
+.perms{margin:0; display:grid; gap:0; border-top:1px solid var(--line)}
+.perm{padding:18px 0; border-bottom:1px solid var(--line)}
+.perm dd{color:var(--soft); max-width:62ch}
+.contact{margin-top:var(--gap); background:var(--wash); border-radius:24px; padding:clamp(26px,5vw,56px)}
+.contact p:last-child{margin:0}
+footer{padding-block:0 max(40px,env(safe-area-inset-bottom)); color:var(--soft); font-size:.95rem}
+
+@media (min-width:680px){
+  .short{grid-template-columns:repeat(3,1fr); column-gap:clamp(24px,4vw,56px)}
+  .short li{border-bottom:0; padding:26px 0}
+  .flow dl{grid-template-columns:2fr 3fr; column-gap:32px}
+  .perm{display:grid; grid-template-columns:minmax(150px,2fr) 5fr; column-gap:32px}
+  .perm dd{margin:0}
+  nav ol{columns:2; column-gap:32px}
 }
-main{max-width:720px;margin:0 auto;overflow-wrap:anywhere}
-h1{font-size:1.6rem;margin:0 0 8px;color:var(--accent)}
-h2{font-size:1.15rem;margin:28px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
-p,li{margin:8px 0}
-ul{padding-left:20px}
-.note{
-  font-size:.85rem;color:var(--muted);background:var(--card);border:1px solid var(--line);
-  border-radius:8px;padding:8px 12px;margin:0 0 16px;
+@media (min-width:1000px){
+  .body{display:grid; grid-template-columns:230px minmax(0,1fr); column-gap:clamp(56px,8vw,120px); align-items:start}
+  nav{position:sticky; top:32px; border:0; background:none; padding:0}
+  nav ol{columns:1}
+  nav a{padding:7px 0; font-size:.98rem}
 }
-.summary{background:var(--card);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px}
-.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0}
-table{border-collapse:collapse;width:100%;min-width:480px;font-size:.95rem}
-th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
-th{background:var(--card)}
-code{font-size:.9em;background:var(--card);padding:1px 4px;border-radius:4px}
-a{color:var(--accent)}
+@media (max-width:999px){ nav{margin-bottom:var(--gap)} }
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+@media print{
+  :root{--bg:#fff; --paper:#fff; --ink:#000; --soft:#333; --line:#bbb; --green:#000; --wash:#fff; --gap:22pt}
+  nav,.skip{display:none} .body{display:block} body{font-size:10.5pt} h1{margin-top:14pt; font-size:26pt} article,.perm{break-inside:avoid}
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#phone">Skip to the policy</a>
+<header class="wrap">
+  <span class="brand"><svg viewBox="40 250 944 660" aria-hidden="true"><defs><linearGradient id="v" gradientUnits="userSpaceOnUse" x1="57" y1="891" x2="969" y2="134"><stop offset="0" stop-color="#2E3FB8"/><stop offset=".5" stop-color="#1FA7B5"/><stop offset="1" stop-color="#3DD69A"/></linearGradient></defs><path fill="url(#v)" d="M57,344 L184,344 L437,782 L377,891 Z"/><path fill="url(#v)" d="M226,344 L353,344 L436,482 L375,595 Z"/><path fill="url(#v)" d="M600,264 L727,264 L437,782 L375,670 Z"/><path fill="url(#v)" d="M842,134 L969,134 L548,891 L422,891 Z"/></svg>Valance</span>
+  <h1>Privacy Policy</h1>
+  <p class="lead">Valance is a personal account book app. This policy explains what happens to your information.</p>
+  <p class="date">Last updated: <time datetime="2026-12-24">2026-12-24</time></p>
+  <ul class="short" id="short" aria-label="Short version">
+    <li><strong>No account, no login, no Valance server.</strong> Your books, entries and photos are stored <strong>only on your phone</strong>.</li>
+    <li>We (the makers of Valance) <strong>cannot see</strong> your data. Nothing is sent to us.</li>
+    <li>No ads, no tracking, no analytics, no selling of data.</li>
+  </ul>
+</header>
+
+<div class="wrap body">
+<nav aria-labelledby="toc"><h2 id="toc">On this page</h2><ol><li><a href="#short">Short version</a></li><li><a href="#phone">What is stored on your phone</a></li><li><a href="#leaves">When something leaves your phone</a></li><li><a href="#permissions">Permissions</a></li><li><a href="#scan">Bill scanning and speech</a></li><li><a href="#widgets">Widgets and PDF footer</a></li><li><a href="#children">Children</a></li><li><a href="#contact">Changes and contact</a></li></ol></nav>
 <main>
-<h1>Valance – Privacy Policy</h1>
-<p class="note">Last updated: <strong>2026-12-23</strong></p>
+<section id="phone">
+  <h2>What is stored on your phone</h2>
+  <p>Your name, optional mobile number, business details you type, books, entries, parties, budgets and bill photos. They stay in Valance's private storage. </p><p>"Erase Valance on this phone" deletes all of it. </p><p>If you set a backup password, Valance keeps it on your phone, encrypted with a key in the Android Keystore when your phone supports it; you can also lock it with your fingerprint. It is removed when you erase Valance.</p>
+</section>
 
-<p>Valance is a personal account book app. This policy explains what happens to your information.</p>
+<section id="leaves">
+  <h2>When something leaves your phone — only when you choose it</h2>
+  <div class="flow">
+    <article>
+      <h3>Google Drive backup</h3>
+      <dl><div><dt>What is sent</dt><dd>Your books and entries (encrypted on the phone if you set a backup password) and photos</dd></div><div><dt>Where</dt><dd><strong>Your own</strong> Google Drive. From version 1.3.10, and only if you allow it, your photos and backups are kept in a hidden folder of your Google Drive that only Valance can open, with one spare copy of your entries in the folder "Valance". Otherwise everything is in the folder "Valance". Valance asks only for the files it creates (<code>drive.file</code>) and its own hidden folder (<code>drive.appdata</code>). Automatic backup can run after every change, also while Valance is closed. You can turn it off any time, and delete the hidden copies in Google Drive on a computer &gt; Settings &gt; Manage apps.</dd></div></dl>
+    </article>
+    <article>
+      <h3>Photo links in reports</h3>
+      <dl><div><dt>What is sent</dt><dd>Copies of the photos in that report</dd></div><div><dt>Where</dt><dd>Your Drive folder "Valance/dead-drops"; anyone with a link can open those photos until the copies are deleted. The copies stay while the entry is in Valance; the next backup deletes them after you delete the entry, or you delete them any time (Backup &gt; Remove shared photo links). In versions before 1.3.10, copies older than 30 days are deleted the next time you make photo links. Off unless you turn it on.</dd></div></dl>
+    </article>
+    <article>
+      <h3>Backup file</h3>
+      <dl><div><dt>What is sent</dt><dd>Everything, incl. photos</dd></div><div><dt>Where</dt><dd>Wherever you save or send the file</dd></div></dl>
+    </article>
+    <article>
+      <h3>Business mode (Wi-Fi)</h3>
+      <dl><div><dt>What is sent</dt><dd>Books of the business you share, encrypted</dd></div><div><dt>Where</dt><dd>Directly to phones on the same Wi-Fi that scanned your QR code</dd></div></dl>
+    </article>
+    <article>
+      <h3>Reports, receipts, reminders</h3>
+      <dl><div><dt>What is sent</dt><dd>What is in that report / message</dd></div><div><dt>Where</dt><dd>The app you share it with (WhatsApp, SMS, email …)</dd></div></dl>
+    </article>
+    <article>
+      <h3>Check for updates</h3>
+      <dl><div><dt>What is sent</dt><dd>Nothing from Valance; the app store on your phone looks for a newer version</dd></div><div><dt>Where</dt><dd>Google Play or the store you installed from</dd></div></dl>
+    </article>
+  </div>
+</section>
 
-<h2>Short version</h2>
-<div class="summary">
-<ul>
-<li><strong>No account, no login, no Valance server.</strong> Your books, entries and photos are stored <strong>only on your phone</strong>.</li>
-<li>We (the makers of Valance) <strong>cannot see</strong> your data. Nothing is sent to us.</li>
-<li>No ads, no tracking, no analytics, no selling of data.</li>
-</ul>
-</div>
+<section id="permissions">
+  <h2>Permissions</h2>
+  <dl class="perms">
+    <div class="perm"><dt>Camera</dt><dd>Scan a bill or a business QR code. Photos stay on the phone.</dd></div>
+    <div class="perm"><dt>Microphone</dt><dd>Speak an entry. Speech is turned into text by your phone's speech service.</dd></div>
+    <div class="perm"><dt>Notifications</dt><dd>Daily reminder you can turn on (POST_NOTIFICATIONS).</dd></div>
+    <div class="perm"><dt>Start after restart</dt><dd>(RECEIVE_BOOT_COMPLETED) keeps the daily reminder working after your phone restarts.</dd></div>
+    <div class="perm"><dt>Fingerprint / face</dt><dd>App Lock, checked by the phone; Valance never sees your fingerprint or face. The same fingerprint check (USE_BIOMETRIC) unlocks the saved backup password, if you choose that.</dd></div>
+    <div class="perm"><dt>Internet / Wi-Fi state</dt><dd>Google Drive backup and business mode on the same Wi-Fi.</dd></div>
+    <div class="perm"><dt>Storage (Android 9 and older)</dt><dd>Save reports to Downloads.</dd></div>
+  </dl>
+</section>
 
-<h2>What is stored on your phone</h2>
-<p>Your name, optional mobile number, business details you type, books, entries, parties, budgets and bill photos. They stay in Valance's private storage. "Erase Valance on this phone" deletes all of it. If you set a backup password, Valance keeps it on your phone, encrypted with a key in the Android Keystore when your phone supports it; you can also lock it with your fingerprint. It is removed when you erase Valance.</p>
+<section id="scan">
+  <h2>Bill scanning and speech</h2>
+  <p>Text on bill photos is read <strong>on the phone</strong>. The smart document scanner runs on the phone through Google Play services. Speech-to-text uses your phone's own Google speech engine: when the offline language pack is installed, speech is handled on the phone; otherwise Google may process the audio online, according to Google's own privacy policy. Valance never sends your entries (books, amounts, remarks) anywhere.</p>
+</section>
 
-<h2>When something leaves your phone — only when you choose it</h2>
-<div class="table-wrap">
-<table>
-<thead><tr><th>Feature</th><th>What is sent</th><th>Where</th></tr></thead>
-<tbody>
-<tr><td>Google Drive backup</td><td>Your books and entries (encrypted on the phone if you set a backup password) and photos</td><td><strong>Your own</strong> Google Drive. From version 1.3.10, and only if you allow it, your photos and backups are kept in a hidden folder of your Google Drive that only Valance can open, with one spare copy of your entries in the folder "Valance". Otherwise everything is in the folder "Valance". Valance asks only for the files it creates (<code>drive.file</code>) and its own hidden folder (<code>drive.appdata</code>). Automatic backup can run after every change, also while Valance is closed. You can turn it off any time, and delete the hidden copies in Google Drive on a computer &gt; Settings &gt; Manage apps.</td></tr>
-<tr><td>Photo links in reports</td><td>Copies of the photos in that report</td><td>Your Drive folder "Valance/dead-drops"; anyone with a link can open those photos until the copies are deleted. The copies stay while the entry is in Valance; the next backup deletes them after you delete the entry, or you delete them any time (Backup &gt; Remove shared photo links). In versions before 1.3.10, copies older than 30 days are deleted the next time you make photo links. Off unless you turn it on.</td></tr>
-<tr><td>Backup file</td><td>Everything, incl. photos</td><td>Wherever you save or send the file</td></tr>
-<tr><td>Business mode (Wi-Fi)</td><td>Books of the business you share, encrypted</td><td>Directly to phones on the same Wi-Fi that scanned your QR code</td></tr>
-<tr><td>Reports, receipts, reminders</td><td>What is in that report / message</td><td>The app you share it with (WhatsApp, SMS, email …)</td></tr>
-<tr><td>Check for updates</td><td>Nothing from Valance; the app store on your phone looks for a newer version</td><td>Google Play or the store you installed from</td></tr>
-</tbody>
-</table>
-</div>
+<section id="widgets">
+  <h2>Widgets and PDF footer</h2>
+  <p>Home-screen widgets show your book names, amounts and who still owes you on your home screen. "Hide amounts" or App Lock hides the amounts and the names of people. The optional "Made with Valance" footer on shared PDFs contains no personal data; you can switch it off in App Settings.</p>
+</section>
 
-<h2>Permissions</h2>
-<ul>
-<li><strong>Camera</strong> – scan a bill or a business QR code. Photos stay on the phone.</li>
-<li><strong>Microphone</strong> – speak an entry. Speech is turned into text by your phone's speech service.</li>
-<li><strong>Notifications</strong> – daily reminder you can turn on (POST_NOTIFICATIONS).</li>
-<li><strong>Start after restart</strong> (RECEIVE_BOOT_COMPLETED) – keeps the daily reminder working after your phone restarts.</li>
-<li><strong>Fingerprint / face</strong> – App Lock, checked by the phone; Valance never sees your fingerprint or face. The same fingerprint check (USE_BIOMETRIC) unlocks the saved backup password, if you choose that.</li>
-<li><strong>Internet / Wi-Fi state</strong> – Google Drive backup and business mode on the same Wi-Fi.</li>
-<li><strong>Storage (Android 9 and older)</strong> – save reports to Downloads.</li>
-</ul>
+<section id="children">
+  <h2>Children</h2>
+  <p>Valance is not made for children under 13.</p>
+</section>
 
-<h2>Bill scanning and speech</h2>
-<p>Text on bill photos is read <strong>on the phone</strong>. The smart document scanner runs on the phone through Google Play services. Speech-to-text uses your phone's own Google speech engine: when the offline language pack is installed, speech is handled on the phone; otherwise Google may process the audio online, according to Google's own privacy policy. Valance never sends your entries (books, amounts, remarks) anywhere.</p>
-<h2>Widgets and PDF footer</h2>
-<p>Home-screen widgets show your book names and balances on your home screen. "Hide amounts" in Valance hides them. The optional "Made with Valance" footer on shared PDFs contains no personal data; you can switch it off in App Settings.</p>
-
-<h2>Children</h2>
-<p>Valance is not made for children under 13.</p>
-
-<h2>Changes and contact</h2>
-<p>Changes to this policy are shown here with a new date. Questions: <a href="mailto:valanceapp.help@gmail.com">valanceapp.help@gmail.com</a>.</p>
+<section id="contact" class="contact">
+  <h2>Changes and contact</h2>
+  <p>Changes to this policy are shown here with a new date. Questions: <a href="mailto:valanceapp.help@gmail.com">valanceapp.help@gmail.com</a>.</p>
+</section>
 </main>
+</div>
+<footer class="wrap">Valance</footer>
 </body>
 </html>
